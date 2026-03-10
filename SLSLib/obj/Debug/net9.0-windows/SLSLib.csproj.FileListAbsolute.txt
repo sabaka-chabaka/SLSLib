@@ -1,0 +1,15 @@
+D:\RiderProjects\SLSLib\SLSLib\bin\Debug\net9.0-windows\SLSLib.deps.json
+D:\RiderProjects\SLSLib\SLSLib\bin\Debug\net9.0-windows\SLSLib.dll
+D:\RiderProjects\SLSLib\SLSLib\bin\Debug\net9.0-windows\SLSLib.pdb
+D:\RiderProjects\SLSLib\SLSLib\bin\Debug\net9.0-windows\SabakaLang.SDK.dll
+D:\RiderProjects\SLSLib\SLSLib\bin\Debug\net9.0-windows\SabakaLang.SDK.pdb
+D:\RiderProjects\SLSLib\SLSLib\obj\Debug\net9.0-windows\SLSLib.csproj.AssemblyReference.cache
+D:\RiderProjects\SLSLib\SLSLib\obj\Debug\net9.0-windows\SLSLib.GeneratedMSBuildEditorConfig.editorconfig
+D:\RiderProjects\SLSLib\SLSLib\obj\Debug\net9.0-windows\SLSLib.AssemblyInfoInputs.cache
+D:\RiderProjects\SLSLib\SLSLib\obj\Debug\net9.0-windows\SLSLib.AssemblyInfo.cs
+D:\RiderProjects\SLSLib\SLSLib\obj\Debug\net9.0-windows\SLSLib.csproj.CoreCompileInputs.cache
+D:\RiderProjects\SLSLib\SLSLib\obj\Debug\net9.0-windows\SLSLib.csproj.Up2Date
+D:\RiderProjects\SLSLib\SLSLib\obj\Debug\net9.0-windows\SLSLib.dll
+D:\RiderProjects\SLSLib\SLSLib\obj\Debug\net9.0-windows\refint\SLSLib.dll
+D:\RiderProjects\SLSLib\SLSLib\obj\Debug\net9.0-windows\SLSLib.pdb
+D:\RiderProjects\SLSLib\SLSLib\obj\Debug\net9.0-windows\ref\SLSLib.dll
